@@ -1,6 +1,6 @@
 ---
 name: sigmaos-free-file-sync-maintenance
-description: Maintain SigmaOS-free-file-sync (system): FreeFileSync folder synchronization for SigmaOS
+description: "Maintain SigmaOS-free-file-sync (system): FreeFileSync folder synchronization for SigmaOS"
 ---
 
 # SigmaOS-free-file-sync Maintenance & Parity Skill
