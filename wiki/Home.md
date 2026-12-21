@@ -4,7 +4,7 @@ FreeFileSync folder synchronization for SigmaOS
 
 ## Overview
 
-`SigmaOS-free-file-sync` is a SigmaOS component repository. It follows the fleet-wide
+`SigmaOS-free-file-sync` — FreeFileSync folder synchronization for SigmaOS. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 
