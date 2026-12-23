@@ -3,6 +3,7 @@ name = "sigmaos_free_file_sync"
 version = "0.1.0"
 edition = "2021"
 license = "GPL-3.0-or-later"
+repository = "https://github.com/AaryanSinghChauhan09/SigmaOS-free-file-sync"
 description = "FreeFileSync folder synchronization for SigmaOS"
 
 [[bin]]
